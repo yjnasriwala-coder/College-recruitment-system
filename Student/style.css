@@ -1,0 +1,82 @@
+/* Custom Header Styling */
+.header-custom {
+    background-color: #6f42c1; /* Purple background */
+    color: white;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 1.5rem;
+  }
+  
+  /* Navbar Customization */
+  .navbar {
+    font-size: 1.2rem; /* Increase font size */
+  }
+  
+  .navbar-brand img {
+    max-height: 80px; /* Adjust the size of the logo */
+  }
+  
+  .navbar-nav .nav-link {
+    color: #333;
+    transition: color 0.3s ease-in-out;
+  }
+  
+  .navbar-nav .nav-link:hover {
+    color: #6f42c1; /* Change to purple on hover */
+  }
+  
+  /* Dropdown Customization */
+  .nav-item.dropdown .nav-link {
+    display: flex;
+    align-items: center;
+  }
+  
+  .nav-item.dropdown .dropdown-menu {
+    background-color: #f8f9fa; /* Light background for dropdown */
+    border: 1px solid #ddd;
+    border-radius: 5px;
+  }
+  
+  .nav-item.dropdown .dropdown-menu .dropdown-item:hover {
+    background-color: #6f42c1;
+    color: white;
+  }
+  
+  /* Admin Image */
+  .nav-item.dropdown img {
+    border-radius: 50%; /* Make the admin icon round */
+    transition: transform 0.3s ease-in-out;
+  }
+  
+  .nav-item.dropdown img:hover {
+    transform: scale(1.1); /* Slight zoom on hover */
+  }
+  
+  /* Footer Styling */
+  .footer-custom {
+    background-color: #343a40; /* Dark background */
+    color: #fff;
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+  }
+  
+  .footer-custom p {
+    margin: 0;
+  }
+  
+  /* Responsive Fixes */
+  @media (max-width: 768px) {
+    .header-custom h5, .header-custom h4 {
+      font-size: 1.2rem;
+    }
+    
+    .navbar-brand img {
+      max-height: 60px;
+    }
+    
+    .nav-item.dropdown img {
+      height: 40px;
+      width: 40px;
+    }
+  }
+  
